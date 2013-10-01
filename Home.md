@@ -1,0 +1,1 @@
+Welcome to the crypt_keeper wiki!
