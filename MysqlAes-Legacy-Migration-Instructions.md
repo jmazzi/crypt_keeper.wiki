@@ -18,8 +18,8 @@ class Secret < ActiveRecord::Base
   end
 
   # The new encryptor you would like to re-encrypt data with
-  def self.new_encryptor
-    @new_encryptor ||= CryptKeeper::Provider::MysqlAesNew.new(key: 'sup')
+  def self.old_encryptor
+    @old_encryptor ||= CryptKeeper::Provider::MysqlAesNew.new(key: 'sup')
   end
 
   # The new encryptor you would like to re-encrypt data with
