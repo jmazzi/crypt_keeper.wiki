@@ -1,4 +1,4 @@
-* Temporarily comment out the `crypt_keeper` line in your model. 
+* Remove the `crypt_keeper` line from your model. 
 * Add the methods below to your model
 * Define `self.encrypted_fields`. It should be an array of attributes you're currently encrypting.
 * Set your `key` for the `old_encryptor`. This should be your current encryption passphrase
