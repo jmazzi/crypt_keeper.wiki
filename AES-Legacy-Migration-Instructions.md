@@ -4,7 +4,7 @@
 * Set your `key` for the `old_encryptor`. This should be your current encryption passphrase
 * Set your `key` and `salt` for the `new_encryptor`
 * Run `Model.rencrypt_all`
-* Add a `crypt_keeper :storage, encryptor: :aes_new, key: 'sup', salt: 'salt'` to use the new encryptor
+* Add a `crypt_keeper :field, encryptor: :aes_new, key: 'sup', salt: 'salt'` to use the new encryptor on the new fields
 * Ensure you can access records and decrypt them as expected
 * Remove the methods you added to your model
 
