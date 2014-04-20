@@ -19,12 +19,12 @@ class Secret < ActiveRecord::Base
 
   # The old encryptor which the records are currently encrypted with
   def self.old_encryptor
-    @old_encryptor ||= CryptKeeper::Provider::MysqlAesNew.new(key: 'sup')
+    @old_encryptor ||= CryptKeeper::Provider::MysqlAes.new(key: 'sup')
   end
 
   # The new encryptor you would like to re-encrypt data with
   def self.new_encryptor
-    @new_encryptor ||= CryptKeeper::Provider::AesNew.new(key: 'sup', salt: 'salt')
+    @new_encryptor ||= CryptKeeper::Provider::MysqlAesNew.new(key: 'sup', salt: 'stuffs')
   end
 
   # Re-encrypt all records with the new_encryptor
