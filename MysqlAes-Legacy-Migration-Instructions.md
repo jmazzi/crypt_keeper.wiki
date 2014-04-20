@@ -10,7 +10,6 @@
 
 ```ruby
 class Secret < ActiveRecord::Base
-  # crypt_keeper :storage, encryptor: :aes, key: 'sup'
 
   # Fields that are currently encrypted
   def self.encrypted_fields
