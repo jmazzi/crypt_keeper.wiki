@@ -30,7 +30,7 @@ class Secret < ActiveRecord::Base
   # Re-encrypt all records with the new_encryptor
   def self.rencrypt_all
     transaction do
-      all.each do |record|
+      find_each do |record|
         encrypted_fields.each do |f|
           plaintext  = old_encryptor.decrypt(record[f])
           ciphertext = new_encryptor.encrypt(plaintext)
