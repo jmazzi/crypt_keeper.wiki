@@ -13,8 +13,8 @@ class Secret < ActiveRecord::Base
   # crypt_keeper :storage, encryptor: :aes, key: 'sup'
 
   # Fields that are currently encrypted
-  def self.old_encryptor
-    @old_encryptor ||= CryptKeeper::Provider::MysqlAes.new(key: 'sup')
+  def self.encrypted_fields
+    [:storage]
   end
 
   # The new encryptor you would like to re-encrypt data with
