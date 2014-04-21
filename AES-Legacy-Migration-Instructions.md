@@ -1,4 +1,4 @@
-CryptKeeper now includes a utility to migrate data. Please **backup all data** before using this tool.
+There are some breaking changes in the new versions of the encryptors. As a result data must be migrated to the new encryptors. CryptKeeper now includes a utility to migrate this data. Please **backup all data** before using this tool.
 
 ```shell
 crypt_keeper --old-key 'old key' --new-key 'hey there' --salt 'delicious' --table-name 'secrets' --columns 'password,location' --old-encryptor aes
